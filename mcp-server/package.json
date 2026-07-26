@@ -1,0 +1,29 @@
+{
+  "name": "derby-mcp-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server + x402-gated score API for Derby, a trustless friendly-wager escrow for World Cup matches on Injective",
+  "scripts": {
+    "build": "tsc -p .",
+    "mcp": "tsx src/index.ts",
+    "http": "tsx src/httpServer.ts",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "@injectivelabs/sdk-ts": "^1.20.23",
+    "@injectivelabs/networks": "^1.20.23",
+    "@injectivelabs/utils": "^1.20.23",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.2",
+    "express": "^4.19.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.9",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4"
+  }
+}
